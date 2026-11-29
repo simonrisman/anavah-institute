@@ -1,7 +1,12 @@
 import { base } from '$app/paths';
 
+/**
+ * Phillip's free Calendly plan allows one active event. The public name is
+ * "Initial Inquiry"; the permanent slug is still /30min (not a /d/ link).
+ * Patients and providers share it.
+ */
 export const patientBookingUrl = 'https://calendly.com/scherb-anavah-institute/30min';
-export const providerBookingUrl = 'https://calendly.com/scherb-anavah-institute/services-for-providers';
+export const providerBookingUrl = patientBookingUrl;
 
 /** True only for a real https://calendly.com/... event link. */
 export function isCalendlyEventUrl(value: string): boolean {
